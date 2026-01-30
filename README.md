@@ -1,3 +1,9 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+# lifeline
+=======
+>>>>>>> c4ee75cbbab09bc39045f566169bfa85b1911ed3
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
@@ -48,3 +54,7 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+<<<<<<< HEAD
+=======
+>>>>>>> c8f70c0 (Initial Commit)
+>>>>>>> c4ee75cbbab09bc39045f566169bfa85b1911ed3
